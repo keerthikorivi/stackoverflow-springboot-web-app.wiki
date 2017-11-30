@@ -68,6 +68,7 @@ controllers should know where to do something but not how to do something
 ->separate validation from object
 ->Unit,Integration
 -> Fluent Validation
+-> Documentation -> Endpoints ,parameters,schema, Formatting(json ISO -861) etc, Gotcha/Errors
 
 GOOD API
 Controller -> Request -> Validator -> Handler/Service -> Back to controller

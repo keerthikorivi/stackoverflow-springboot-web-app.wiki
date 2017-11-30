@@ -83,3 +83,5 @@ https://stormpath.com/blog/linking-and-resource-expansion-rest-api-tips
 https://www.youtube.com/watch?v=5WXYw4J4QOU
 http://www.codingpedia.org/ama/tutorial-rest-api-design-and-implementation-in-java-with-jersey-and-spring/
 
+https://github.com/rajagp/RESTDesign/blob/master/Practical%20RESTFul%20Webservices%20API%20Design-codemash2016.pdf
+

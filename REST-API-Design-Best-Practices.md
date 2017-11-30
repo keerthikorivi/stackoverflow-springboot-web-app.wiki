@@ -1,1 +1,80 @@
--Auditing
+because simple!=easy
+
+REST - Representational state transfer
+cdn??
+-> URI
+-> HTTP HEADERS
+-> content type
+-> HATEOS
+
+REST is a particu
+
+KISS - Keep It Simple Stupid
+    -> Dont be creative
+    -> Return proper error codes(do what developers expect)
+    -> Return what is required no more or no less (for instance in an employees send point there is no need for his SSN, but his first and last name is required)
+200 OK
+201 Created
+400 Bad Request
+404 Not Found
+401 UnAuthorized
+403 Forbidden
+
+reduce the number of requests when they are related just have a single request
+Do the obvious
+If you had to do something unsual then document them 
+
+HTTP Verbs
+GET - get
+PUT - Update, send all the properties
+POST - Create
+DELETE - individual resources(Delete all! Not a good idea)
+PATCH - basically like PUT but would update only few properties
+
+Don't mutate data with GET
+Resource Identification
+Noun vs Verbs
+Identifier be plural nouns
+URI be like GET /employees
+            GET /employees/1234
+
+expand?
+
+Considerations while doing GET
+Sorting Filtering Paging
+limit offset
+colum indexed then its easy to filter
+versioning?
+
+GET /v1/customers
+->Error Reporting
+-> Return the array of errors and error code and doc to the error
+
+Security
+SSL /Encryption/ Authentication
+free certificates -> Dont roll your own encryption
+basic auth -> username, password
+Oauth consumer facing API 
+DTOS per request/per object
+controllers should know where to do something but not how to do something
+
+->Error handling and validation?
+-> When HATEOS?
+-> Versioning?
+->Filter,sorting,pagination
+-> Assume all data is bad and validate it
+-> Security concerns sql injection etc
+->OAUTH?
+->separate validation from object
+->Unit,Integration
+-> Fluent Validation
+
+GOOD API
+Controller -> Request -> Validator -> Handler/Service -> Back to controller
+Google Mediatr
+
+
+https://www.youtube.com/watch?v=x0yNKU-tz1Y
+
+
+

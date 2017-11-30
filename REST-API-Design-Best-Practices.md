@@ -84,4 +84,4 @@ https://www.youtube.com/watch?v=5WXYw4J4QOU
 http://www.codingpedia.org/ama/tutorial-rest-api-design-and-implementation-in-java-with-jersey-and-spring/
 
 https://github.com/rajagp/RESTDesign/blob/master/Practical%20RESTFul%20Webservices%20API%20Design-codemash2016.pdf
-
+http://www.robertomarchetto.com/java_rest_api_best_practices_spring_boot

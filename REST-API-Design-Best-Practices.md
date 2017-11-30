@@ -74,8 +74,11 @@ GOOD API
 Controller -> Request -> Validator -> Handler/Service -> Back to controller
 Google Mediatr
 
+https://blog.philipphauer.de/restful-api-design-best-practices/ 
+https://pages.apigee.com/rs/apigee/images/api-design-ebook-2012-03.pdf
+
 
 https://www.youtube.com/watch?v=x0yNKU-tz1Y
-
+https://stormpath.com/blog/linking-and-resource-expansion-rest-api-tips
 
 

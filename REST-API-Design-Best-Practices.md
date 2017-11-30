@@ -81,4 +81,5 @@ https://pages.apigee.com/rs/apigee/images/api-design-ebook-2012-03.pdf
 https://www.youtube.com/watch?v=x0yNKU-tz1Y
 https://stormpath.com/blog/linking-and-resource-expansion-rest-api-tips
 https://www.youtube.com/watch?v=5WXYw4J4QOU
+http://www.codingpedia.org/ama/tutorial-rest-api-design-and-implementation-in-java-with-jersey-and-spring/
 

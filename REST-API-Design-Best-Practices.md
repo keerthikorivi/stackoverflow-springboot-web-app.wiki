@@ -104,3 +104,4 @@ If modified since
 star wars api
 partial updates
 
+http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api

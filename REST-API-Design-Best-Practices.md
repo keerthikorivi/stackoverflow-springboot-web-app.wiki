@@ -109,3 +109,4 @@ https://pdfs.semanticscholar.org/c0d2/4da533bcfa10bd3ec914f0142de6ab511a34.pdf
 https://api.stackexchange.com/docs
 https://blog.octo.com/en/design-a-rest-api/
 Field selection
+https://blog.mwaysolutions.com/2014/06/05/10-best-practices-for-better-restful-api/

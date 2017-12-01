@@ -101,4 +101,6 @@ play around with this https://api.stackexchange.com/docs/tags#page=10&pagesize=1
 Partial Updates
 GET can be partial or 
 If modified since
+star wars api
+partial updates
 

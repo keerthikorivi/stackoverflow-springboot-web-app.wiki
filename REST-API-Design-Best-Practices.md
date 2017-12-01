@@ -88,3 +88,5 @@ https://github.com/rajagp/RESTDesign/blob/master/Practical%20RESTFul%20Webservic
 http://www.robertomarchetto.com/java_rest_api_best_practices_spring_boot
 http://www.drdobbs.com/web-development/restful-web-services-a-tutorial/240169069
 https://en.wikipedia.org/wiki/Full-text_search
+
+Using UUID for id generation instead of incremental approach

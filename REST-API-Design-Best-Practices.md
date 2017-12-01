@@ -97,3 +97,8 @@ https://www.youtube.com/watch?v=48azd2VqtP0
 Define content type in the head3er
 
 play around with this https://api.stackexchange.com/docs/tags#page=10&pagesize=10&order=desc&sort=popular&filter=default&site=stackoverflow&run=true
+
+Partial Updates
+GET can be partial or 
+If modified since
+

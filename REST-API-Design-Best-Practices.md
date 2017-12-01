@@ -6,6 +6,7 @@ cdn??
 -> HTTP HEADERS
 -> content type
 -> HATEOS
+-> HTTP VERBS - COMMON ONES THAT ARE USED
 
 REST is a particu
 

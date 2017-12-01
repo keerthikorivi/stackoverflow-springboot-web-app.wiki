@@ -90,3 +90,5 @@ http://www.drdobbs.com/web-development/restful-web-services-a-tutorial/240169069
 https://en.wikipedia.org/wiki/Full-text_search
 
 Using UUID for id generation instead of incremental approach
+
+https://www.youtube.com/watch?v=48azd2VqtP0

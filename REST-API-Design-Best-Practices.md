@@ -110,3 +110,4 @@ https://api.stackexchange.com/docs
 https://blog.octo.com/en/design-a-rest-api/
 Field selection
 https://blog.mwaysolutions.com/2014/06/05/10-best-practices-for-better-restful-api/
+https://gigsterous.github.io/

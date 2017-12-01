@@ -106,3 +106,4 @@ partial updates
 
 http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api
 https://pdfs.semanticscholar.org/c0d2/4da533bcfa10bd3ec914f0142de6ab511a34.pdf
+https://api.stackexchange.com/docs

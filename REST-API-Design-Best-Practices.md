@@ -92,3 +92,6 @@ https://en.wikipedia.org/wiki/Full-text_search
 Using UUID for id generation instead of incremental approach
 
 https://www.youtube.com/watch?v=48azd2VqtP0
+
+
+Define content type in the head3er
